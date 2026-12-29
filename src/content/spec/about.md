@@ -1,9 +1,9 @@
-# About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
+# 关于我
 
-::github{repo="saicaca/fuwari"}
+我是 xmy1453，一名在校本科生，喜欢折腾桌面工具、AI 应用和各种小系统。
 
-> ### Sources of images used in this site
-> - [Unsplash](https://unsplash.com/)
-> - [星と少女](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
-> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
+这个博客用来记录技术与随笔。我的代码都在 GitHub 上：
+
+::github{repo="xmy1453/fuwari-blog"}
+
+- GitHub：[github.com/xmy1453](https://github.com/xmy1453)
